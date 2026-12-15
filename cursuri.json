@@ -1,0 +1,29 @@
+{
+  "cursuri": [
+      {
+        "idCurs": "101",
+        "denumire": "DAM",
+        "profesorTitular": "Popescu Ion"
+      },
+      {
+        "idCurs": "102",
+        "denumire": "CTS",
+        "profesorTitular": "Ionescu Vasile"
+      },
+      {
+        "idCurs": "103",
+        "denumire": "POO",
+        "profesorTitular": "Vasilescu Gigel"
+      },
+      {
+        "idCurs": "104",
+        "denumire": "TW",
+        "profesorTitular": "Georgescu Ion"
+      },
+      {
+        "idCurs": "105",
+        "denumire": "SDD",
+        "profesorTitular": "Profesor Examen"
+      }
+    ]
+}
