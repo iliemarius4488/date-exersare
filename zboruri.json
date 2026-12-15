@@ -1,0 +1,29 @@
+{
+	"zboruri": [
+			{
+				"id": "1",
+				"destinatie": "Madrid",
+				"durata": "180"
+			},
+			{
+				"id": "2",
+				"destinatie": "Roma",
+				"durata": "120"
+			},
+			{
+				"id": "3",
+				"destinatie": "Porto",
+				"durata": "240"
+			},
+			{
+				"id": "4",
+				"destinatie": "Sofia",
+				"durata": "60"
+			},
+			{
+				"id": "5",
+				"destinatie": "Cairo",
+				"durata": "270"
+			}
+		]
+}
