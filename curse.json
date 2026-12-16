@@ -1,0 +1,29 @@
+{
+	"curse": [
+			{
+				"id": "1",
+				"destinatie": "Cluj-Napoca",
+				"distanta": "380"
+			},
+			{
+				"id": "2",
+				"destinatie": "Constanta",
+				"distanta": "220"
+			},
+			{
+				"id": "3",
+				"destinatie": "Sofia",
+				"distanta": "200"
+			},
+			{
+				"id": "4",
+				"destinatie": "Pitesti",
+				"distanta": "109"
+			},
+			{
+				"id": "5",
+				"destinatie": "Tecuci",
+				"distanta": "270"
+			}
+		]
+}
