@@ -1,0 +1,29 @@
+{
+  "cursuri": [
+      {
+        "idCurs": "101",
+        "denumire": "DAM",
+        "examen": "true"
+      },
+      {
+        "idCurs": "102",
+        "denumire": "CTS",
+        "examen": "true"
+      },
+      {
+        "idCurs": "103",
+        "denumire": "POO",
+        "examen": "true"
+      },
+      {
+        "idCurs": "104",
+        "denumire": "TW",
+        "examen": "false"
+      },
+      {
+        "idCurs": "105",
+        "denumire": "SD",
+        "examen": "false"
+      }
+    ]
+}
